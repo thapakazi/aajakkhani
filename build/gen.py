@@ -273,7 +273,7 @@ let filter='';
 function apply(){{
   let n=0;
   cards.forEach(c=>{{const ok=!filter||c.dataset.tags.split(' ').includes(filter);c.hidden=!ok;if(ok)n++;}});
-  document.querySelectorAll('section.cat[id]:not(#glance)').forEach(s=>{{s.hidden=!s.querySelector('.dish:not([hidden])');}});
+  document.querySelectorAll('section.cat[id]:not(#glance):not(#thanks)').forEach(s=>{{s.hidden=!s.querySelector('.dish:not([hidden])');}});
   status.textContent=filter?`${{n}} ${{filter.toLowerCase()}} dishes shown.`:`${{n}} dishes from across Nepal.`;
 }}
 document.querySelectorAll('.filt').forEach(b=>b.onclick=()=>{{

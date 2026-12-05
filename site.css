@@ -86,6 +86,10 @@ footer { color:var(--muted); font-size:.85rem; padding:48px 0 32px; }
 .right { background:var(--good-bg); border-radius:14px; padding:4px 18px 10px; margin-top:24px; }
 .right h2 { color:var(--good); margin-top:16px; }
 .sources li { font-size:.9rem; overflow-wrap:anywhere; }
+.credits { list-style:none; padding:0; margin:8px 0 0; columns:2 420px; column-gap:28px; font-size:.85rem; color:var(--muted); }
+.credits li { break-inside:avoid; padding:6px 0; border-bottom:1px solid var(--line); line-height:1.45; }
+.credits a { color:inherit; }
+.credits a.plain strong { color:var(--ink); }
 .pager { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:34px 0 0; }
 .watch { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:16px; margin:18px 0 6px; }
 @media (max-width:640px) { .watch { grid-template-columns:minmax(0,1fr); } }

@@ -155,6 +155,9 @@ notes, sources[{title, url}]. Missing or empty keys are skipped on the page.
   does, by its content security policy), the script catches the `securitypolicyviolation` event,
   puts the thumbnail back and shows a note. The "Watch on YouTube" link always works.
   On a normal web host (GitHub Pages, Netlify, any server) the video plays on the page.
+- The home page ends with a "Thank you" section (`#thanks`, built in pages.py) crediting every
+  photo (author + licence), video (channel) and article (site), plus the design inspiration.
+  Every detail page footer links to it. Keep it in sync: it is generated, so it updates itself.
 - Home cards with a video show a "▶ Video" link to the detail page's `#watch` block.
 - Nobody has watched the videos end to end yet; they were picked from titles, channels and
   the oEmbed check. Weakest picks: thukpa (Indian channel, Tibetan style), tsampa and khapse
@@ -188,7 +191,15 @@ To add a whole community, add a tuple to `SECTIONS` in gen.py (id, title, Devana
 
 ## 10. Publishing
 
-The site is published as a private claude.ai artifact:
+The site is published in two places.
+
+**GitHub Pages (main public site):** https://thapakazi.github.io/aajakkhani/
+- Repo: https://github.com/thapakazi/aajakkhani (public; Pages serves the `main` branch root).
+- To update: rebuild, commit, `git push`. Pages redeploys in about a minute.
+- `.nojekyll` is there so GitHub serves files as-is.
+- Videos play inline here.
+
+**claude.ai artifact (private copy):**
 
 - URL: https://claude.ai/artifact/6bsHc8sFrnG35hEf7XsqRP
 - slug: `2d5bf8b5-5f48-4530-b080-a7d44395d7b6`
@@ -222,4 +233,3 @@ Research agents flagged these as thin or estimated. A Nepali cook or family memb
 - A festival calendar (which dish on which day, in Bikram Sambat and Gregorian dates).
 - Nepali-language version of the pages.
 - More communities: Magar, Gurung, Tamang, Dolpo, Muslim and Marwari kitchens of Nepal.
-- Self-host the site (e.g. GitHub Pages) so videos play inline for everyone.

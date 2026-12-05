@@ -42,6 +42,10 @@ DETAIL_CSS = """
 .right { background:var(--good-bg); border-radius:14px; padding:4px 18px 10px; margin-top:24px; }
 .right h2 { color:var(--good); margin-top:16px; }
 .sources li { font-size:.9rem; overflow-wrap:anywhere; }
+.credits { list-style:none; padding:0; margin:8px 0 0; columns:2 420px; column-gap:28px; font-size:.85rem; color:var(--muted); }
+.credits li { break-inside:avoid; padding:6px 0; border-bottom:1px solid var(--line); line-height:1.45; }
+.credits a { color:inherit; }
+.credits a.plain strong { color:var(--ink); }
 .pager { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:34px 0 0; }
 .watch { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:16px; margin:18px 0 6px; }
 @media (max-width:640px) { .watch { grid-template-columns:minmax(0,1fr); } }
@@ -169,7 +173,7 @@ for k, x in enumerate(D):
   {body}
   <nav class="pager"><a class="btn" href="{slug(prev_["n"])}.html">← {e(prev_["n"])}</a><a class="btn" href="{slug(next_["n"])}.html">{e(next_["n"])} →</a></nav>
 </main>
-<footer><div class="wrap narrow"><p>Written from the sources listed above, in our own words. Recipes vary from home to home; this is one good way, not the only one.</p></div></footer>
+<footer><div class="wrap narrow"><p>Written from the sources listed above, in our own words. Recipes vary from home to home; this is one good way, not the only one. <a href="../index.html#thanks">Thanks and credits</a>.</p></div></footer>
 <script>
 {{
   document.querySelectorAll(".player").forEach(btn => btn.addEventListener("click", () => {{
@@ -210,6 +214,30 @@ for k, x in enumerate(D):
 '''
     open(os.path.join(ROOT, "dishes", sl + ".html"), "w").write(html_)
 
+# thank-you credits at the tail of the home page
+rows = []
+chan, sites, photogs = set(), set(), set()
+for x in D:
+    sl_ = slug(x["n"]); i = img(x["f"]); m = media.get(sl_) or {}
+    who = i["artist"] or "Wikimedia Commons"; photogs.add(who)
+    parts = [f'Photo: <a href="{e(i["page"])}" target="_blank" rel="noopener">{e(who)}</a> ({e(i["lic"])})']
+    v = m.get("video")
+    if v:
+        chan.add(v["channel"])
+        parts.append(f'Video: <a href="https://www.youtube.com/watch?v={e(v["id"])}" target="_blank" rel="noopener">{e(v["channel"])}</a>')
+    a = m.get("article")
+    if a:
+        sites.add(a["site"])
+        parts.append(f'Article: <a href="{e(a["url"])}" target="_blank" rel="noopener">{e(a["site"])}</a>')
+    rows.append(f'<li><a class="plain" href="dishes/{sl_}.html"><strong>{e(x["n"])}</strong></a> · ' + " · ".join(parts) + "</li>")
+nsrc = sum(len(d.get("sources", [])) for d in details.values())
+credits = f'''<section class="cat thanks" id="thanks"><h2>Thank you <span class="np" lang="ne">धन्यवाद</span></h2>
+<p class="blurb">This site is a collection of other people's work. Thank you to the {len(photogs)} photographers who shared their pictures on Wikimedia Commons under free licences, the {len(chan)} YouTube cooks and channels whose videos we link and embed, and the writers and publications behind the {len(sites)} articles we recommend and the {nsrc} sources listed across the recipe pages. Thanks too to <a href="https://friendsgiving.codebycarson.com/" target="_blank" rel="noopener">Friendsgiving at Carson's</a>, whose page inspired this design, and to every Nepali home cook who keeps these dishes alive.</p>
+<p class="blurb">Photos keep their original licences (CC BY, CC BY-SA, CC0); follow each link for the full licence and author. Videos and articles belong to their creators and are linked, not copied. Recipe text is written in our own words from the sources on each dish page. If you made something here and want a credit changed or removed, open an issue on <a href="https://github.com/thapakazi/aajakkhani" target="_blank" rel="noopener">GitHub</a>.</p>
+<ul class="credits">{"".join(rows)}</ul></section>
+'''
+assert "</main>\n<footer>" in index
+index = index.replace("</main>\n<footer>", credits + "</main>\n<footer>", 1)
 # mark cards that have a video
 for sl_, m in media.items():
     if m.get("video"):
