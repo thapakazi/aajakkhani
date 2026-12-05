@@ -29,7 +29,7 @@ e.g. `/recipes/main-ihr-smothered-turkey.html`). Keep this look unless the owner
 - Warm cream background, dark brown text, a rust accent colour. Has a dark mode
   (follows the system setting and the `data-theme="dark|light"` attribute on `<html>`).
 - Serif headings (Iowan Old Style / Palatino / Georgia), system sans-serif body text.
-- Home page: title, a short intro, a "Pick a dish for me" button (random dish), filter
+- Home page: title, a short intro, a "Roll for a dish" dice button (see "Dice" below), filter
   buttons (Vegetarian, Meat, Sweet, Fermented, Festival, Street), a "Who cooks what" list
   linking to every dish, then one section per community with a grid of cards.
 - Cards: 16:10 photo on top, title + Devanagari name, description, Who / When, tag chips,
@@ -41,6 +41,12 @@ e.g. `/recipes/main-ihr-smothered-turkey.html`). Keep this look unless the owner
   Shopping list items are checkboxes, remembered per dish in `localStorage`.
   Steps have numbered circles. A "What right looks like" box is green. Prev/next links at the bottom.
 - Must work on a phone (one column) and in a narrow side panel.
+- Dice: the header button (and, on screens 720px wide or less, a floating 🎲 button pinned
+  bottom-right) opens a popup (a bottom sheet on phones) with a random dish: photo, names,
+  description and a "How it's made" link. The 🎲 in the popup rolls again. Only 5 rolls per page
+  visit, no repeats, picked from the dishes the current filter shows. After the 5th roll the dice
+  is disabled and the popup says "Pugyo! That's 5 rolls. Aba euta roja — just pick one:" with
+  the 5 rolled dishes as links. Reloading the page resets it.
 
 ## 3. Communities and dishes (37)
 

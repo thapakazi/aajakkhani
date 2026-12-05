@@ -228,6 +228,29 @@ ul.everyone {{ list-style:none; margin:0; padding:0; max-width:80ch; }}
 ul.everyone li {{ padding:8px 12px; border-radius:9px; }}
 .grid {{ display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:18px; }}
 .dish {{ background:var(--surface); border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; transition:box-shadow .3s, border-color .3s; }}
+.fab {{ display:none; position:fixed; right:16px; bottom:calc(16px + env(safe-area-inset-bottom,0px)); z-index:20; width:60px; height:60px; border-radius:50%; border:0; background:var(--accent); color:var(--accent-ink); font-size:30px; line-height:1; box-shadow:0 6px 18px rgba(0,0,0,.35); cursor:pointer; }}
+@media (max-width:720px) {{ .fab {{ display:grid; place-items:center; }} }}
+dialog.roll {{ border:1px solid var(--line); border-radius:18px; background:var(--surface); color:var(--ink); padding:0; width:min(440px,94vw); max-height:92vh; overflow:auto; }}
+dialog.roll::backdrop {{ background:rgba(20,12,6,.6); }}
+@media (max-width:720px) {{ dialog.roll {{ width:100vw; max-width:100vw; margin:auto 0 0; border-radius:18px 18px 0 0; border-bottom:0; padding-bottom:env(safe-area-inset-bottom,0px); }} }}
+.roll-head {{ display:flex; justify-content:space-between; align-items:center; padding:12px 16px 0; }}
+.roll-head .count {{ font-size:.85rem; color:var(--muted); font-weight:600; }}
+.roll-x {{ font:inherit; font-size:1.5rem; line-height:1; background:none; border:0; color:var(--muted); cursor:pointer; width:44px; height:44px; }}
+.roll-dish {{ padding:6px 16px 4px; }}
+.roll-dish img {{ width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:12px; display:block; background:var(--soft); }}
+.roll-dish h2 {{ margin:12px 0 2px; font-size:1.5rem; }}
+.roll-dish p {{ margin:6px 0 0; color:var(--muted); font-size:.93rem; line-height:1.45; }}
+.roll-actions {{ display:flex; gap:10px; align-items:center; padding:14px 16px 16px; flex-wrap:wrap; }}
+.die {{ width:64px; height:64px; border-radius:16px; border:1px solid var(--line); background:var(--soft); font-size:36px; line-height:1; cursor:pointer; display:grid; place-items:center; }}
+.die:disabled {{ opacity:.4; cursor:default; }}
+.die.spin {{ animation:spin .6s ease-out; }}
+@keyframes spin {{ 0% {{ transform:rotate(0) scale(1); }} 50% {{ transform:rotate(360deg) scale(1.2); }} 100% {{ transform:rotate(720deg) scale(1); }} }}
+@media (prefers-reduced-motion:reduce) {{ .die.spin {{ animation:none; }} }}
+.roll-actions .hint {{ font-size:.85rem; color:var(--muted); flex:1; min-width:120px; }}
+.roll-done {{ margin:0 16px 16px; padding:12px 14px; border-radius:12px; background:var(--soft); }}
+.roll-done p {{ margin:0 0 8px; font-weight:600; }}
+.roll-done ul {{ list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px; }}
+.roll-done a {{ display:inline-block; padding:8px 12px; border-radius:999px; background:var(--surface); border:1px solid var(--line); color:var(--ink); text-decoration:none; font-size:.9rem; font-weight:600; }}
 .dish.pick {{ border-color:var(--accent); box-shadow:0 0 0 3px var(--accent); }}
 .dish[hidden] {{ display:none; }}
 .dish .photo {{ display:block; aspect-ratio:16/10; background:var(--soft); overflow:hidden; }}
@@ -255,7 +278,7 @@ footer {{ color:var(--muted); font-size:.85rem; padding:48px 0 32px; }}
   <dl class="event"><div><dt>Dishes</dt><dd>{len(D)}</dd></div><div><dt>Food cultures</dt><dd>{len(SECTIONS) - 2}, plus festivals and street food</dd></div></dl>
   <p class="lede">"So, what do we eat now?" gets asked in every Nepali kitchen. Nepal has more than 120 ethnic groups, and each one answers it a little differently: the Newar with feasts of beaten rice and buffalo, the Thakali with buckwheat and black lentils, the Limbu with fermented soybeans and millet beer, the Tharu with rice-flour dumplings and river snails.</p>
   <p class="lede">This page lists the dishes cooked in Nepali homes, grouped by the community they come from, with who makes them and when.</p>
-  <p><button class="btn primary big" id="pick">🎲 Aaba k khane ta? Pick a dish for me</button></p>
+  <p><button class="btn primary big" id="pick">🎲 Aaba k khane ta? Roll for a dish</button></p>
   <div class="filters" role="group" aria-label="Filter dishes">{filters}</div>
   <p class="status" id="status"></p>
 </div></header>
@@ -267,6 +290,13 @@ footer {{ color:var(--muted); font-size:.85rem; padding:48px 0 32px; }}
 <footer><div class="wrap">
   <p>Photos from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>; each card credits its photographer and licence, and the photo links to the original file. Many dishes are shared across communities; the grouping shows where a dish is most closely associated, not who owns it.</p>
 </div></footer>
+<button class="fab" id="fab" type="button" aria-label="Aaba k khane ta? Roll the dice for a dish">🎲</button>
+<dialog class="roll" id="roll" aria-labelledby="roll-name">
+  <div class="roll-head"><span class="count" id="roll-count"></span><button class="roll-x" type="button" id="roll-close" aria-label="Close">×</button></div>
+  <div class="roll-dish"><a id="roll-link"><img id="roll-img" alt=""></a><h2 id="roll-name"></h2><span class="np" lang="ne" id="roll-np"></span><p id="roll-desc"></p></div>
+  <div class="roll-actions"><button class="die" type="button" id="roll-die" aria-label="Roll again">🎲</button><span class="hint" id="roll-hint">Not feeling it? Roll again.</span><a class="btn primary" id="roll-go">How it's made →</a></div>
+  <div class="roll-done" id="roll-done" hidden><p>Pugyo! That's 5 rolls. Aba euta roja — just pick one:</p><ul id="roll-list"></ul></div>
+</dialog>
 <script>
 const cards=[...document.querySelectorAll('.dish')], status=document.getElementById('status');
 let filter='';
@@ -278,12 +308,42 @@ function apply(){{
 }}
 document.querySelectorAll('.filt').forEach(b=>b.onclick=()=>{{
   document.querySelectorAll('.filt').forEach(x=>x.classList.toggle('on',x===b));filter=b.dataset.f;apply();}});
-document.getElementById('pick').onclick=()=>{{
-  const vis=cards.filter(c=>!c.hidden), c=vis[Math.floor(Math.random()*vis.length)];
-  cards.forEach(x=>x.classList.remove('pick'));c.classList.add('pick');
-  c.scrollIntoView({{behavior:'smooth',block:'center'}});
-  status.textContent=`Tonight: ${{c.querySelector('h3').firstChild.textContent.trim()}}.`;
-}};
+const MAX=5, dlg=document.getElementById('roll'), die=document.getElementById('roll-die');
+let rolled=[];
+const $=id=>document.getElementById(id);
+function show(c){{
+  const name=c.querySelector('h3 a').textContent.trim(), href=c.querySelector('h3 a').getAttribute('href');
+  $('roll-img').src=c.querySelector('.photo img').getAttribute('src');
+  $('roll-name').textContent=name; $('roll-np').textContent=c.querySelector('h3 .np').textContent;
+  $('roll-desc').textContent=c.querySelector('.dish-body > p').textContent;
+  $('roll-link').href=href; $('roll-go').href=href;
+  cards.forEach(x=>x.classList.remove('pick')); c.classList.add('pick');
+  status.textContent=`Tonight: ${{name}}.`;
+}}
+function render(){{
+  const left=MAX-rolled.length;
+  $('roll-count').textContent=`Roll ${{rolled.length}} of ${{MAX}}`;
+  die.disabled=left<=0;
+  $('roll-hint').textContent=left>0?`Not feeling it? Roll again (${{left}} left).`:'No rolls left.';
+  $('roll-done').hidden=left>0;
+  if(left<=0) $('roll-list').innerHTML=rolled.map(c=>{{const a=c.querySelector('h3 a');return `<li><a href="${{a.getAttribute('href')}}">${{a.textContent.trim()}}</a></li>`;}}).join('');
+  if(left<=0) requestAnimationFrame(()=>$('roll-done').scrollIntoView({{block:'nearest'}}));
+}}
+function roll(){{
+  if(rolled.length>=MAX) return;
+  let pool=cards.filter(c=>!c.hidden&&!rolled.includes(c));
+  if(!pool.length) pool=cards.filter(c=>!rolled.includes(c));
+  const c=pool[Math.floor(Math.random()*pool.length)];
+  rolled.push(c); show(c); render();
+  die.classList.remove('spin'); void die.offsetWidth; die.classList.add('spin');
+}}
+function open_(){{
+  if(!dlg.open){{ if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open',''); }}
+  if(!rolled.length) roll(); else {{ show(rolled[rolled.length-1]); render(); }}
+}}
+$('pick').onclick=open_; $('fab').onclick=open_; die.onclick=roll;
+$('roll-close').onclick=()=>dlg.close();
+dlg.addEventListener('click',ev=>{{ if(ev.target===dlg) dlg.close(); }});
 apply();
 </script>
 </body>

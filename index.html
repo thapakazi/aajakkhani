@@ -12,7 +12,7 @@
   <dl class="event"><div><dt>Dishes</dt><dd>37</dd></div><div><dt>Food cultures</dt><dd>5, plus festivals and street food</dd></div></dl>
   <p class="lede">"So, what do we eat now?" gets asked in every Nepali kitchen. Nepal has more than 120 ethnic groups, and each one answers it a little differently: the Newar with feasts of beaten rice and buffalo, the Thakali with buckwheat and black lentils, the Limbu with fermented soybeans and millet beer, the Tharu with rice-flour dumplings and river snails.</p>
   <p class="lede">This page lists the dishes cooked in Nepali homes, grouped by the community they come from, with who makes them and when.</p>
-  <p><button class="btn primary big" id="pick">🎲 Aaba k khane ta? Pick a dish for me</button></p>
+  <p><button class="btn primary big" id="pick">🎲 Aaba k khane ta? Roll for a dish</button></p>
   <div class="filters" role="group" aria-label="Filter dishes"><button class="btn filt on" data-f="">All</button><button class="btn filt" data-f="Vegetarian">Vegetarian</button><button class="btn filt" data-f="Meat">Meat</button><button class="btn filt" data-f="Sweet">Sweet</button><button class="btn filt" data-f="Fermented">Fermented</button><button class="btn filt" data-f="Festival">Festival</button><button class="btn filt" data-f="Street">Street</button></div>
   <p class="status" id="status"></p>
 </div></header>
@@ -462,6 +462,13 @@
 <footer><div class="wrap">
   <p>Photos from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>; each card credits its photographer and licence, and the photo links to the original file. Many dishes are shared across communities; the grouping shows where a dish is most closely associated, not who owns it.</p>
 </div></footer>
+<button class="fab" id="fab" type="button" aria-label="Aaba k khane ta? Roll the dice for a dish">🎲</button>
+<dialog class="roll" id="roll" aria-labelledby="roll-name">
+  <div class="roll-head"><span class="count" id="roll-count"></span><button class="roll-x" type="button" id="roll-close" aria-label="Close">×</button></div>
+  <div class="roll-dish"><a id="roll-link"><img id="roll-img" alt=""></a><h2 id="roll-name"></h2><span class="np" lang="ne" id="roll-np"></span><p id="roll-desc"></p></div>
+  <div class="roll-actions"><button class="die" type="button" id="roll-die" aria-label="Roll again">🎲</button><span class="hint" id="roll-hint">Not feeling it? Roll again.</span><a class="btn primary" id="roll-go">How it's made →</a></div>
+  <div class="roll-done" id="roll-done" hidden><p>Pugyo! That's 5 rolls. Aba euta roja — just pick one:</p><ul id="roll-list"></ul></div>
+</dialog>
 <script>
 const cards=[...document.querySelectorAll('.dish')], status=document.getElementById('status');
 let filter='';
@@ -473,12 +480,42 @@ function apply(){
 }
 document.querySelectorAll('.filt').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.filt').forEach(x=>x.classList.toggle('on',x===b));filter=b.dataset.f;apply();});
-document.getElementById('pick').onclick=()=>{
-  const vis=cards.filter(c=>!c.hidden), c=vis[Math.floor(Math.random()*vis.length)];
-  cards.forEach(x=>x.classList.remove('pick'));c.classList.add('pick');
-  c.scrollIntoView({behavior:'smooth',block:'center'});
-  status.textContent=`Tonight: ${c.querySelector('h3').firstChild.textContent.trim()}.`;
-};
+const MAX=5, dlg=document.getElementById('roll'), die=document.getElementById('roll-die');
+let rolled=[];
+const $=id=>document.getElementById(id);
+function show(c){
+  const name=c.querySelector('h3 a').textContent.trim(), href=c.querySelector('h3 a').getAttribute('href');
+  $('roll-img').src=c.querySelector('.photo img').getAttribute('src');
+  $('roll-name').textContent=name; $('roll-np').textContent=c.querySelector('h3 .np').textContent;
+  $('roll-desc').textContent=c.querySelector('.dish-body > p').textContent;
+  $('roll-link').href=href; $('roll-go').href=href;
+  cards.forEach(x=>x.classList.remove('pick')); c.classList.add('pick');
+  status.textContent=`Tonight: ${name}.`;
+}
+function render(){
+  const left=MAX-rolled.length;
+  $('roll-count').textContent=`Roll ${rolled.length} of ${MAX}`;
+  die.disabled=left<=0;
+  $('roll-hint').textContent=left>0?`Not feeling it? Roll again (${left} left).`:'No rolls left.';
+  $('roll-done').hidden=left>0;
+  if(left<=0) $('roll-list').innerHTML=rolled.map(c=>{const a=c.querySelector('h3 a');return `<li><a href="${a.getAttribute('href')}">${a.textContent.trim()}</a></li>`;}).join('');
+  if(left<=0) requestAnimationFrame(()=>$('roll-done').scrollIntoView({block:'nearest'}));
+}
+function roll(){
+  if(rolled.length>=MAX) return;
+  let pool=cards.filter(c=>!c.hidden&&!rolled.includes(c));
+  if(!pool.length) pool=cards.filter(c=>!rolled.includes(c));
+  const c=pool[Math.floor(Math.random()*pool.length)];
+  rolled.push(c); show(c); render();
+  die.classList.remove('spin'); void die.offsetWidth; die.classList.add('spin');
+}
+function open_(){
+  if(!dlg.open){ if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open',''); }
+  if(!rolled.length) roll(); else { show(rolled[rolled.length-1]); render(); }
+}
+$('pick').onclick=open_; $('fab').onclick=open_; die.onclick=roll;
+$('roll-close').onclick=()=>dlg.close();
+dlg.addEventListener('click',ev=>{ if(ev.target===dlg) dlg.close(); });
 apply();
 </script>
 </body>
