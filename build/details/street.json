@@ -1,0 +1,122 @@
+[
+{
+"slug":"momo","name":"Momo",
+"also_called":["Mamacha (Nepal Bhasa)","Mo:mo","Buff momo","Jhol momo","C-momo"],
+"summary":"Pleated steamed dumplings stuffed with spiced minced buffalo or chicken, served with a tomato-sesame achar or floated in a warm jhol broth.",
+"about":["Momo are small steamed dumplings: a thin wheat wrapper around juicy minced meat flavoured with onion, ginger, garlic and spices. In Kathmandu the usual filling is buffalo (buff), with chicken, vegetable and paneer versions close behind.","The wrapper should be soft but not doughy, and the filling should release a little broth when you bite in. They are eaten by hand, dipped in a tangy, smoky tomato-sesame achar that has some heat and a nutty finish.","Two street-food spin-offs are worth knowing. Jhol momo comes in a thin, spiced sesame-tomato broth (jhol) instead of a side dip. C-momo is steamed or fried momo tossed in a chilli sauce."],
+"culture":["Momo are first associated with the Newar community of the Kathmandu Valley, who call them mamacha. A common story says Newar traders brought the recipe back from Tibet, though historians still debate which way the dumpling travelled.","Today momo are the everyday snack of Nepal, sold from street carts to restaurants and eaten at any hour. Fillings and sauces vary by shop, and the jhol style is a modern street-food development."],
+"serves":"4 (about 24 momo)","hands_on":"1 hr","total":"1 hr 45 min (includes 30 min dough rest)","difficulty":"Medium",
+"ingredients":[
+{"group":"Dough","items":["2 cups (250 g) all-purpose flour (maida)","1/2 tsp salt","About 1/2 cup (120 ml) warm water"]},
+{"group":"Filling","items":["1 lb (450 g) minced buffalo or chicken (use something with some fat)","1 medium onion, very finely chopped","2 tbsp finely chopped cilantro","1 tbsp minced ginger","4 cloves garlic, minced","1 tsp ground cumin","1 tsp ground coriander","1/2 tsp ground timur (Sichuan pepper) or black pepper","1 tsp salt","1 tbsp oil or mustard oil","2 tbsp water"]},
+{"group":"Tomato-sesame achar","items":["4 medium ripe tomatoes (about 500 g)","1/4 cup (35 g) white sesame seeds","2 dried red chillies","4 cloves garlic","1 tbsp chopped fresh ginger","2 tbsp mustard oil","1/4 tsp fenugreek seeds (methi), optional","1 tsp salt","1 tsp lemon juice","Chopped cilantro to finish"]}
+],
+"steps":[
+"Mix flour and salt, add warm water a little at a time and knead 8 to 10 minutes into a firm, smooth dough. Cover and rest 30 minutes.",
+"Mix all filling ingredients and stir in one direction for a minute or two until sticky. Add the 2 tbsp water for juiciness. Chill while you roll.",
+"Char the tomatoes over a gas flame (3 to 4 minutes each) or under a hot broiler (about 10 minutes), turning, then peel off loose skin.",
+"Toast the sesame seeds in a dry pan for 2 to 3 minutes until pale gold. Heat the mustard oil until it just smokes, add the fenugreek for a few seconds, then let the oil cool until lukewarm.",
+"Pulse the tomatoes, sesame, chillies, garlic, ginger and salt to a coarse paste. Stir in the oil and lemon juice, top with cilantro and rest 15 minutes.",
+"Roll the dough into a log, cut into about 24 pieces, and roll each into a thin 3-inch (8 cm) circle, keeping the centre slightly thicker than the edge.",
+"Put a heaped tablespoon of filling in the middle of a wrapper.",
+"Pleat the edge toward the centre in small folds, turning as you go, then pinch the top closed. Cover finished momo with a damp cloth.",
+"Oil a steamer rack (or line it with cabbage leaves) and set the momo on it with a little space between them.",
+"Steam over boiling water for 10 to 12 minutes (about 12 for buff). Serve hot with the achar."
+],
+"looks_right":["The wrapper turns slightly translucent and shiny, and it is not sticky when you touch it.","Biting in releases hot, savoury juices.","The achar is red-orange, chunky, smoky and nutty rather than a smooth sauce."],
+"tips":["Do not use very lean meat or the filling goes dry. Buffalo is hard to find outside Nepal, so use chicken thigh or a mix of beef and pork.","Keep the wrapper thin at the edges or the pleats become doughy.","Timur is sold at Nepali and Indian stores; black pepper plus a little ground Sichuan pepper is a stand-in.","For jhol, thin extra achar with warm water or stock and pour it over steamed momo."],
+"variations":["Jhol momo: served in a warm, thin sesame-tomato broth.","C-momo: momo tossed in a spicy chilli-garlic sauce.","Fried (kothey) momo, and veg, paneer or chhurpi fillings.","Sweet momo with khoa (milk solids) in the Kathmandu Valley."],
+"serve_with":["Tomato-sesame achar","Jhol (warm broth)","Chilli garlic sauce","Hot tea"],
+"notes":"Most people in Nepal eat momo at momo shops, but they are also made at home, often as a family activity. The filling and fold times here are typical home quantities; sources vary on exact ratios.",
+"sources":[{"title":"Momo (food) - Wikipedia","url":"https://en.wikipedia.org/wiki/Momo_(food)"},{"title":"Momo achar - Nepalese Taste","url":"https://nepalesetaste.pages.dev/recipes/momo-achar/"},{"title":"Jhol momo - Nepalese Taste","url":"https://nepalesetaste.pages.dev/recipes/jhol-momo/"}]
+},
+{
+"slug":"sekuwa","name":"Sekuwa",
+"also_called":["Sekuwa (Sekwa)","Sikuwa","Nepali barbecue"],
+"summary":"Marinated cubes of meat, skewered and roasted over charcoal or wood fire until smoky and slightly charred, often eaten with beaten rice.",
+"about":["Sekuwa is Nepal's classic grilled meat. Goat, chicken, buffalo, pork or lamb is cut into pieces, marinated in ginger, garlic, spices and mustard oil, then roasted over an open fire.","The outside is charred and smoky, the inside juicy, and the flavour is garlicky, warm with spice and sharp from lemon. It is often finished with a splash of hot mustard oil and fenugreek.","It is eaten as a snack or appetiser, usually with chiura (beaten rice), tomato achar, sliced onion and green chilli, often with a drink of raksi or beer."],
+"culture":["The name is linked to the Nepali verb sekne, to cook over direct heat. Sekuwa is popular across Nepal, and the eastern town of Dharan is widely known for it. Eastern hill communities such as the Limbu and Rai are often credited with the tradition, though I found only one source saying so.","It is a social food, served at festivals, celebrations and gatherings, and sold at roadside stalls and small restaurants."],
+"serves":"4","hands_on":"30 min","total":"4 hr 50 min (marinate at least 4 hours; overnight is better)","difficulty":"Easy",
+"ingredients":[
+{"group":"Meat","items":["1 lb (500 g) boneless goat, pork, or chicken thigh, cut into 1-inch (2.5 cm) cubes"]},
+{"group":"Marinade","items":["1.5 tbsp garlic paste","1 tbsp ginger paste","1.5 tsp ground cumin","1 tsp ground coriander","1.5 tsp red chilli powder","1 tsp ground turmeric","1/2 tsp fenugreek seeds, toasted and crushed","1 tsp garam masala","1 tbsp mustard oil","1 tbsp lemon juice or plain yogurt","Salt to taste"]},
+{"group":"To finish and serve","items":["1 tbsp mustard oil","1/2 tsp fenugreek seeds","Chopped cilantro","Sliced onion, green chilli, lemon wedges"]}
+],
+"steps":[
+"Put the meat in a bowl and add all the marinade ingredients.",
+"Mix well, rubbing the marinade into every piece.",
+"Cover and refrigerate at least 4 hours (overnight if you can).",
+"If using wooden skewers, soak them in water for 30 minutes. Heat a charcoal grill to medium-high, or heat the oven to 425 F (220 C).",
+"Thread the meat onto skewers, leaving small gaps between pieces.",
+"Grill 15 to 20 minutes, turning often, until cooked through and slightly charred. In the oven, roast 20 to 25 minutes, turning once halfway.",
+"Heat 1 tbsp mustard oil until smoking, add the fenugreek seeds and fry until dark brown.",
+"Pour the hot oil over the cooked meat, scatter with cilantro, and serve at once."
+],
+"looks_right":["Dark, charred edges with browned juicy meat inside.","No pink in the centre of pork or chicken, and juices run clear.","A strong smell of smoke, mustard oil and garlic."],
+"tips":["Mustard oil is sold at Indian stores; it is pungent, so use only what is listed. Neutral oil is a pale substitute.","Do not skip the marinade time, or the spice stays on the surface.","No grill: use a very hot oven and finish under the broiler for char."],
+"variations":["Meat choices: goat (khasi), chicken, buffalo, pork or lamb.","Paneer or fish sekuwa for those who avoid meat or want something lighter.","Some cooks add yogurt to the marinade and baste with ghee."],
+"serve_with":["Chiura (beaten rice)","Tomato achar","Sliced onion and green chilli","Lemon wedges","Raksi or beer"],
+"notes":"Usually bought from street vendors and restaurants, where it is roasted over charcoal. A home grill or oven works. I could not find a Dharan-specific marinade; the recipe above is a general Nepali one.",
+"sources":[{"title":"Try the traditional Nepali sekuwa recipe with Chef Ram Bahadur Budhathoki - Outlook Traveller Eats","url":"https://oteats.outlooktraveller.com/recipe/try-the-traditional-nepali-sekuwa-recipe-with-chef-ram-bahadur-budhathoki"},{"title":"Lamb sekuwa (grilled marinated lamb) - SBS Food","url":"https://www.sbs.com.au/food/recipe/lamb-sekuwa-grilled-marinated-lamb/nc2gdbhnw"},{"title":"Sekuwa - Wikipedia","url":"https://en.wikipedia.org/wiki/Sekuwa"}]
+},
+{
+"slug":"panipuri","name":"Panipuri",
+"also_called":["Phulki","Phuchka","Golgappa (India)","Pani puri"],
+"summary":"Crisp hollow shells filled with spiced potato and peas, then dunked in chilled sour, spicy water and eaten whole in one bite.",
+"about":["Panipuri is a snack of small, crisp, hollow puffed shells. Each is cracked open, stuffed with a spiced potato filling, and dipped in cold, sour, spicy water (pani).","The shell shatters, then the cold tangy water floods your mouth with tamarind, mint, chilli and black salt. You eat it in one go before it softens.","In Kathmandu the filling often includes boiled white peas and chopped onion, and some stalls add crushed Wai Wai instant noodles for crunch."],
+"culture":["Panipuri is a favourite across Nepal and India, and is a regular sight around Kathmandu's streets and chowks. In Nepal it is called panipuri or phulki.","Its exact origin is unknown. Food historians link it to the wider chaat tradition of northern India. Vendors typically serve one at a time, so friends eat in rounds, with a final dry puri often served at the end."],
+"serves":"4 (about 24 puri)","hands_on":"40 min","total":"1 hr (includes chilling the pani)","difficulty":"Easy",
+"ingredients":[
+{"group":"Filling","items":["1 large potato, boiled and mashed","1/2 cup (90 g) boiled white peas","1/2 medium onion, chopped","1 small tomato, chopped","1/4 cup chopped cilantro","1 green chilli, chopped","1 tsp red chilli flakes","1 tsp chaat masala","1 tsp black salt (kala namak)","1/2 tbsp lemon juice","Optional: 1 packet crushed Wai Wai noodles"]},
+{"group":"Pani","items":["1 cup tamarind pulp (soak 1/2 cup tamarind in 1 cup warm water, strain)","1 cup chopped cilantro and 12 to 15 mint leaves, blended with 2 green chillies, 3 garlic cloves, 1 inch (2.5 cm) ginger and 1 tbsp lemon juice","2 tsp chaat masala","2 tsp black salt","2 tsp amchur (dried mango powder)","1 tsp red chilli powder","A pinch of asafoetida (hing)","3 cups (700 ml) ice-cold water"]},
+{"group":"Shells","items":["24 ready-made panipuri shells (from an Indian or Nepali grocery)"]}
+],
+"steps":[
+"Boil potato and peas until soft. Mash the potato coarsely.",
+"Mix the potato, peas, onion, tomato, cilantro, chilli, spices, black salt and lemon juice for the filling. Fold in crushed noodles just before serving, if using.",
+"Blend the cilantro, mint, chillies, garlic, ginger and lemon juice with a splash of water into a smooth green paste.",
+"Stir the paste into the tamarind pulp and add the pani spices.",
+"Add the cold water and taste. It should be sour, hot and salty. Adjust, then chill.",
+"Just before serving, tap a hole in the top of each shell with your thumb.",
+"Fill each shell with 1 to 2 spoonfuls of filling.",
+"Dunk it into the pani and eat in one bite, immediately."
+],
+"looks_right":["Shells are crisp and hollow, and snap when you tap them.","The pani is thin, brownish-green, and very cold.","The first bite is crunchy, then sour, spicy and salty."],
+"tips":["Fill and dunk one at a time; soggy shells are the most common failure.","Black salt and amchur are in Indian grocery stores. Lemon juice plus extra tamarind covers the sourness if amchur is missing.","Pani tastes weaker once cold, so season it a little stronger than seems right."],
+"variations":["Wai Wai panipuri with crushed instant noodles and chilli oil.","Chickpea or black chickpea instead of white peas.","Sweet tamarind water alongside the spicy green one.","Dry puri with no water."],
+"serve_with":["Extra pani in a glass","Sweet tamarind chutney","Lemon wedges"],
+"notes":"Almost always bought from street vendors, and shells are bought ready-made even when the filling and pani are made at home. I did not find a Kathmandu-specific written pani recipe; quantities come from a Nepali Wai Wai version and general recipes.",
+"sources":[{"title":"Nepali Wai Wai Pani Puri Recipe - Tempting Treat","url":"https://temptingtreat.com/?p=9397"},{"title":"Golgappa - Wikipedia","url":"https://en.wikipedia.org/wiki/Golgappa"}]
+},
+{
+"slug":"laphing","name":"Laphing",
+"also_called":["Laping","Laphin","Liangfen (Chinese relative)"],
+"summary":"Cold, slippery starch noodles tossed in a fiery chilli-garlic sauce, a Tibetan street food made popular by Boudha in Kathmandu.",
+"about":["Laphing is a cold dish of soft, jelly-like starch sheets cut into wide noodles and dressed with chilli oil, soy sauce, vinegar and garlic. Many stalls add pieces of spongy wheat gluten.","It is slippery, chewy, sour, salty and very hot, and it is usually served cold in a bowl or on a plate, or rolled up and sliced. Some versions come with crushed instant noodles on top.","It is a hot-weather snack, eaten with a spoon or chopsticks and often a cup of tea."],
+"culture":["Laphing comes from Tibetan cuisine and is related to the Chinese cold starch dish liangfen. The name is said to mean cold (la) and jelly-like (phing).","Tibetan refugees brought it to Nepal after 1959, and it was long found around Boudha, where many settled. From the mid-2000s it spread into mainstream Kathmandu street food, with many local variations."],
+"serves":"3","hands_on":"1 hr 15 min","total":"7 hr (starch needs 4 to 5 hours to settle)","difficulty":"Hard",
+"ingredients":[
+{"group":"Noodles and gluten","items":["2 cups (320 g) all-purpose flour (maida)","Pinch of salt","Water","Pinch of turmeric (for colour, optional)","1/2 tbsp yeast (for the gluten)"]},
+{"group":"Chilli oil","items":["4 tbsp chilli flakes","5 to 6 cloves garlic, chopped","2 tbsp sesame seeds, toasted","1/2 cup (120 ml) neutral oil","1 bay leaf","1/2-inch (1 cm) piece ginger","1 tsp Sichuan pepper","1 star anise","Salt"]},
+{"group":"Sauce","items":["2 tbsp light soy sauce","1 tbsp dark soy sauce","4 tbsp white vinegar","Garlic water (1 crushed clove soaked in 1/4 cup water for a few hours)","1 spring onion, chopped"]}
+],
+"steps":[
+"Mix flour and salt with enough water to form a soft dough. Rest 30 minutes, knead again, and rest 10 to 15 minutes.",
+"Submerge the dough in a large bowl of water and knead it under water for 5 to 10 minutes until it turns milky. Pour the milky water into another bowl. Repeat until the dough no longer makes milky water. What remains is the gluten.",
+"Strain the combined milky water, cover, and leave 4 to 5 hours or overnight so the starch settles.",
+"Rinse the gluten until the water runs clear. Mix it with the yeast, rest 30 minutes, steam about 20 minutes until spongy, cool and cut into small pieces.",
+"For the chilli oil, put chilli flakes, garlic and sesame in a heatproof bowl. Heat the oil with bay leaf, ginger, Sichuan pepper and star anise until fragrant, then remove the spices and heat the oil until slightly smoking.",
+"Pour the hot oil over the chilli mix, cover, and let it cool.",
+"Pour off the clear water above the settled starch. Stir in the turmeric and mix into a smooth batter.",
+"Oil a plate, spread a thin layer of batter, and steam 3 to 4 minutes until set. Repeat with the rest, oiling the plate each time. Let the sheets cool and lift them off.",
+"Mix the soy sauces, vinegar, garlic water, spring onion, chilli oil and salt.",
+"Cut the sheets into wide strips, toss with the gluten pieces and sauce, and serve cold."
+],
+"looks_right":["Sheets are pale yellow, thin and slippery, and hold together when lifted.","Gluten is spongy and takes up the sauce.","The sauce is red, glossy and sharp with vinegar."],
+"tips":["Make the sheets thin, or they will be rubbery.","Ready-made mung bean sheet jelly (liangfen) from Asian stores saves most of the work; mung bean starch is the traditional base and gives a firmer set.","Wash the gluten fully or the noodles will taste raw."],
+"variations":["Dry laphing: rolled and sliced with chilli oil, no sauce.","Sauce laphing: served in a pool of soy-vinegar sauce.","Topped with crushed instant noodles.","Tibetan versions may differ from Nepali stalls, which often add more chilli."],
+"serve_with":["Extra chilli oil","Sliced cucumber","Hot tea","Chopped cilantro"],
+"notes":"Usually bought from street stalls, especially around Boudha. This home method uses wheat flour starch, as in a Nepali recipe I found; wikipedia says mung bean starch is the traditional base, and I did not find a tested mung-bean ratio.",
+"sources":[{"title":"Laping - Wikipedia","url":"https://en.wikipedia.org/wiki/Laping"},{"title":"Homemade laphing recipe - Onlinekhabar English","url":"https://english.onlinekhabar.com/recipe-laphing-at-home-nepal-lockdown.html"}]
+}
+]

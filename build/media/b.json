@@ -1,0 +1,146 @@
+[
+ {
+  "slug": "choila",
+  "article": {
+   "title": "The Absolutely Divine Taste of Chhoila",
+   "site": "ECS Nepal",
+   "url": "https://ecs.com.np/cover-story/the-absolutely-divine-taste-of-chhoila",
+   "why": "A Nepali magazine feature on what chhoila is and why Newars love it."
+  },
+  "video": {
+   "id": "SzC0JtMDl_Y",
+   "title": "Dashain special Chicken Choila || How to Make Newari Style choila || Chef Suni",
+   "channel": "Chef Suni",
+   "lang": "Nepali",
+   "why": "Clear steps for Newari-style choila with the mustard oil and fenugreek finish."
+  }
+ },
+ {
+  "slug": "yomari",
+  "article": {
+   "title": "How to make Yomari for Yomari Punhi",
+   "site": "Onlinekhabar English",
+   "url": "https://english.onlinekhabar.com/make-yomari-punhi-newa-festival-nepal.html",
+   "why": "Explains the Yomari Punhi festival and walks through making the dumplings."
+  },
+  "video": {
+   "id": "de33NMp_8pE",
+   "title": "How to make Yomari | Traditional Newari Yomari Recipe | Easy Step-by-Step",
+   "channel": "Gharko Mitho Khana",
+   "lang": "English",
+   "why": "Step-by-step dough, chaku filling and shaping."
+  }
+ },
+ {
+  "slug": "kwati",
+  "article": {
+   "title": "Recipe of Kwati",
+   "site": "myRepublica",
+   "url": "https://myrepublica.nagariknetwork.com/news/recipe-of-kwati",
+   "why": "A Nepali newspaper recipe for the Janai Purnima bean soup."
+  },
+  "video": {
+   "id": "hzGN-UC8_V0",
+   "title": "Traditional Nepalese Dish- How to make Kwati (Mixed Bean Soup)?",
+   "channel": "World Cuisine with Ramesh",
+   "lang": "English",
+   "why": "Shows the mixed sprouted beans cooked into kwati."
+  }
+ },
+ {
+  "slug": "juju-dhau",
+  "article": {
+   "title": "Bhaktapur's curd is not just for paddy planting day",
+   "site": "Nepali Times",
+   "url": "https://nepalitimes.com/bhaktapurs-curd-is-not-just-for-paddy-planting-day",
+   "why": "Feature on Bhaktapur's king curd and its place in Newar culture."
+  },
+  "video": {
+   "id": "A2wAZ3UKba4",
+   "title": "JUJU DHAU Homemade||Special Yogurt||Bhaktapur Special Juju Dhau(King of Yogurt)||Best Yogurt Recipe",
+   "channel": "Sabi cooks",
+   "lang": "English",
+   "why": "A home method for thick sweet juju dhau."
+  }
+ },
+ {
+  "slug": "lakhamari",
+  "article": {
+   "title": "Laakhamari (Newari Ceremonial Sweet Bread)",
+   "site": "Taste of Nepal",
+   "url": "https://tasteofnepal.blogspot.com/2012/03/laakha-mari-newari-ceremonial-sweet.html",
+   "why": "Blog recipe and context for the ceremonial Newari sweet."
+  },
+  "video": {
+   "id": "Xyy37nXgCoc",
+   "title": "Lakha:mari recipe| How to make aaitha| Lakhamari recipe| Newari sweet dish| Tihar special",
+   "channel": "The Food Art",
+   "lang": "English",
+   "why": "Shows the dough, shaping and frying of lakhamari."
+  }
+ },
+ {
+  "slug": "thakali-khana-set",
+  "article": {
+   "title": "Thakali delights",
+   "site": "Nepali Times",
+   "url": "https://nepalitimes.com/thakali-delights",
+   "why": "Feature on Thakali cooking and the khana set."
+  },
+  "video": {
+   "id": "MLvK-9pVv0c",
+   "title": "Authentic Thakali Khana Set Recipe | Nepali Traditional Thali",
+   "channel": "Balkrishna Cooking & Food Recipe",
+   "lang": "Nepali",
+   "why": "Shows how the parts of a Thakali set are cooked and plated."
+  }
+ },
+ {
+  "slug": "thukpa",
+  "article": {
+   "title": "Nepalese chicken noodle soup (thukpa)",
+   "site": "SBS Food",
+   "url": "https://www.sbs.com.au/food/recipes/nepalese-chicken-noodle-soup-thukpa",
+   "why": "Tested chicken thukpa recipe by a Nepali-born chef."
+  },
+  "video": {
+   "id": "nC8yR7bhD5U",
+   "title": "Chicken Thukpa | Chicken Noodle Soup | How To Make Tibetan Thukpa | Winter Special Recipe",
+   "channel": "Get Curried",
+   "lang": "English",
+   "why": "Clear steps for a chicken thukpa."
+  }
+ },
+ {
+  "slug": "tsampa",
+  "article": {
+   "title": "Tsampa: It Doesn't Get More Tibetan Than This!",
+   "site": "YoWangdu",
+   "url": "https://www.yowangdu.com/tibetan-food/tsampa",
+   "why": "Explains tsampa and how it is eaten."
+  },
+  "video": {
+   "id": "6j5EQbc5gWE",
+   "title": "Tsampa| How to Make & Eat Tsampa; aka roasted Tibetan barley flour",
+   "channel": "Himalayan Dumplings",
+   "lang": "English",
+   "why": "Shows making and eating tsampa."
+  }
+ },
+ {
+  "slug": "khapse",
+  "article": {
+   "title": "Khapse Recipe: How to Make Tibetan Losar Pastries",
+   "site": "YoWangdu",
+   "url": "https://www.yowangdu.com/tibetan-food/khapse",
+   "why": "Recipe and Losar context for khapse."
+  },
+  "video": {
+   "id": "k6czZ3LiNWU",
+   "title": "Khapse: How to Make Tibetan Losar Pastries",
+   "channel": "YoWangdu",
+   "lang": "English",
+   "why": "Shows the dough, cutting and frying of basic khapse."
+  }
+ }
+]

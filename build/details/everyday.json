@@ -1,0 +1,330 @@
+[
+{
+"slug": "dal-bhat-tarkari",
+"name": "Dal Bhat Tarkari",
+"also_called": ["Dal bhat", "Daal bhaat", "Dal bhat tarkari"],
+"summary": "Nepal's everyday plate: steamed rice, a pot of lentil soup, a seasonal vegetable curry, and a spoonful of pickle with stir-fried greens.",
+"about": [
+"Dal bhat tarkari is a full meal built from parts. Bhat is plain rice, dal is a thin to medium lentil soup, and tarkari is a dry-ish curry of whatever vegetables are in season. Achar (pickle) and saag (stir-fried greens) fill out the plate.",
+"The dal is soft and savory with onion, garlic, ginger and a little turmeric. The tarkari is mild and homey, and the achar adds a sharp, sour or spicy bite. Everything is mixed together as you eat.",
+"It is served on a round metal plate or thali, often with small bowls. Many households eat it twice a day, at midday and in the evening, and refills of rice are normal."
+],
+"culture": [
+"In the Terai plains and the Kathmandu Valley rice has long been the staple, and dal bhat spread more widely as farming and trade improved. In the high hills, porridges such as dhindo made from maize, millet, buckwheat or barley were the older daily food, and they can still take the place of rice.",
+"Nepali dal is often finished with jimbu, a dried Himalayan herb fried in ghee. Trekkers lean on the meal for energy, and a popular saying credits it with 'dal bhat power, 24 hour'. A Thakali-style set can come with eight or nine side dishes."
+],
+"serves": "4",
+"hands_on": "40 min",
+"total": "1 hr 15 min (pickle can be bought)",
+"difficulty": "Easy",
+"ingredients": [
+{"group": "Bhat (rice)", "items": ["1 cup (200 g) rice, rinsed until the water runs clear", "1 1/4 cups (300 ml) water, plus a pinch of salt (adjust to your rice)"]},
+{"group": "Dal", "items": ["1 cup (200 g) red, yellow or black lentils, rinsed", "2 tbsp ghee or oil", "1 onion, finely chopped", "2 garlic cloves, minced", "1 inch (2.5 cm) fresh ginger, grated", "1 tsp coriander seeds, crushed", "1/2 tsp turmeric", "1/2 tsp red chili powder", "3 cups (750 ml) water", "1 tsp salt", "2 tbsp chopped cilantro"]},
+{"group": "Tarkari (vegetable curry)", "items": ["1 tbsp oil", "2 garlic cloves and 1 tsp grated ginger", "2 dried red chilies, chopped", "About 3 cups (400 g) mixed chopped vegetables, such as potato, green beans, cauliflower, cabbage", "2 tomatoes, chopped", "1 tsp ground cumin", "1/2 tsp red chili powder", "1 tsp salt", "1 tsp garam masala"]},
+{"group": "Saag and achar", "items": ["A big handful of mustard greens or spinach, 2 garlic cloves, 1 green chili, 1 tbsp mustard oil", "A spoonful of tomato achar, gundruk achar or any pickle you like"]}
+],
+"steps": [
+"Rinse the rice, put it in a pot with the water and salt, bring to a boil, cover, and cook on low until the water is absorbed. Rest 10 minutes, then fluff.",
+"Rinse the lentils until the water is clear.",
+"Heat the ghee or oil in a pot and cook the onion until soft and translucent but not brown.",
+"Lower the heat. Stir in the garlic, ginger, crushed coriander, chili powder and turmeric for about 3 minutes.",
+"Add the lentils and stir, then pour in the water and bring to a boil. Add the salt.",
+"Cover and simmer, stirring now and then, until the lentils fall apart (about 25 minutes; about 7 pressure-cooker whistles). Add water if it gets too thick. Stir in the cilantro.",
+"For the tarkari, heat the oil and fry the garlic, ginger and dried chilies for a minute.",
+"Add the vegetables, cover, and cook on medium until tender, stirring occasionally.",
+"Add tomatoes, cumin, chili powder and salt. Cover and cook until the tomatoes collapse, then stir in the garam masala and cook a few more minutes.",
+"For the saag, heat mustard oil, fry the garlic and chili briefly, add the greens and salt, and stir over high heat until just wilted.",
+"Serve each person a mound of rice with the dal poured around it, the tarkari and saag beside it, and a little achar."
+],
+"looks_right": [
+"Rice grains are soft, separate and not mushy.",
+"The dal is creamy and pourable, like a thick soup, with no hard lentils left.",
+"Vegetables are tender but still hold their shape, with a lightly coated, not watery, sauce.",
+"The saag is bright green and glossy."
+],
+"tips": [
+"Do not skip rinsing the lentils; it removes foam and grit.",
+"Outside Nepal, masoor (red) or toor dal from an Indian store works well; use black lentils (maas) for a heartier, earthier dal.",
+"Three or four vegetables are plenty. Cabbage, potato, cauliflower and beans are an easy mix.",
+"If you cannot find mustard oil, use any neutral oil; the flavor will be milder."
+],
+"variations": [
+"In the hills, dhindo replaces rice, and gundruk or sinki appear as the soup or side.",
+"Newar and Thakali households add more side dishes, and some serve meat, fish, curd or ghee.",
+"Dal can be finished with a tempering of jimbu, or with cumin and dried chili fried in ghee."
+],
+"serve_with": ["Tomato achar", "Gundruk achar", "Stir-fried saag", "Papad", "Yogurt or ghee"],
+"notes": "Cooked in nearly every home daily. The recipe here is a basic version; every family has its own dal and tarkari.",
+"sources": [
+{"title": "Dal bhat - Wikipedia", "url": "https://en.wikipedia.org/wiki/Dal_bhat"},
+{"title": "Nepalese Dal Bhat Tarkari - Abby's Hearth", "url": "https://abbyshearth.com/nepalese-dal-bhat-tarkari/"}
+]
+},
+{
+"slug": "gundruk",
+"name": "Gundruk",
+"also_called": ["Gundruk ko jhol (the soup)", "Gundruk ko achar (the pickle)"],
+"summary": "A sour soup made from dried, fermented leafy greens, the best-known fermented food of the Nepali hills.",
+"about": [
+"Gundruk is leafy greens, usually mustard, radish or cauliflower leaves, that are wilted, fermented for several days and sun-dried until dark and brittle. It smells sharply sour and keeps for months.",
+"Gundruk ko jhol is the soup most people mean when they say gundruk: a thin, tangy, hot broth with tomato, garlic and chili. The greens turn soft and savory with a clean sourness.",
+"It is eaten over steamed rice or alongside dhindo. A small bowl goes a long way."
+],
+"culture": [
+"Gundruk is made in autumn when greens are plentiful, and it supplies vegetables through winter and the monsoon when fresh ones are scarce. It is a household craft across the Nepali hills and among Nepali-speaking communities in Darjeeling, Sikkim and Bhutan.",
+"Darjeeling families say fermentation makes food more digestible, and they advise eating it in small amounts and not at night. It is often counted among Nepal's national dishes."
+],
+"serves": "3",
+"hands_on": "20 min",
+"total": "35 min with store-bought gundruk (making gundruk takes about 1 week of fermenting plus 2-3 days drying)",
+"difficulty": "Easy",
+"ingredients": [
+{"group": "Gundruk ko jhol", "items": ["1/4 cup (about 10 g) dried gundruk, about 1 tbsp per person is typical", "2 tbsp mustard oil (or any oil)", "1 red onion, finely chopped", "3-4 garlic cloves, chopped", "1/2 tsp grated ginger", "1 green chili, chopped", "2 tomatoes, chopped", "1/2 tsp turmeric", "1/2 tsp red chili powder", "Salt to taste", "3 cups (750 ml) water", "1 boiled potato, chopped (optional)", "Fresh cilantro for garnish"]}
+],
+"steps": [
+"Soak the gundruk in water for 10-15 minutes, rinse, and squeeze out the water. Chop roughly.",
+"Heat the oil in a deep pot until hot; if using mustard oil, let it smoke briefly and cool slightly.",
+"Add the garlic, onion, ginger and green chili and fry until the onion softens.",
+"Stir in the tomatoes and cook until they break down.",
+"Add the squeezed gundruk and fry for a couple of minutes.",
+"Add turmeric, chili powder and salt, and fry until the raw turmeric smell goes.",
+"If you like a thicker soup, add the boiled potato and mash it into the mixture with the back of a ladle.",
+"Pour in the water, bring to a rolling boil, and simmer 10 minutes.",
+"Taste for salt and sourness, then garnish with cilantro and serve hot."
+],
+"looks_right": [
+"The broth is reddish-gold, thin, and noticeably sour.",
+"The greens are soft with no crunchy stems.",
+"It smells tangy and earthy, with no burnt garlic."
+],
+"tips": [
+"Gundruk is sold at Nepali and Himalayan stores and online; look for dark dried leaves in a bag.",
+"If it comes out too sour, add a pinch of sugar or a boiled potato.",
+"Roasted black soybeans are a traditional addition; add a handful with the water.",
+"There is no true substitute, but sauerkraut juice and spinach will give a rough sour-green taste."
+],
+"variations": [
+"Some cooks add roasted soybeans (bhatmas) or thicken with a flour-and-water paste.",
+"Ghee and timur (Sichuan pepper) can replace mustard oil in the tempering.",
+"Gundruk ko achar is a dry pickle with sesame, chili and lemon, served as a side."
+],
+"serve_with": ["Steamed rice", "Dhindo", "Roasted soybeans", "Boiled potatoes"],
+"notes": "Making gundruk: wilt mustard, radish or cauliflower leaves for 1-2 days, shred or pound them, pack tight into a jar with no salt, add a little warm water if needed, and leave in a warm place for about 4-7 days until pleasantly sour. Then sun-dry for a few days until brittle. Most people buy it rather than make it.",
+"sources": [
+{"title": "Gundruk - Wikipedia", "url": "https://en.wikipedia.org/wiki/Gundruk"},
+{"title": "A Beloved Recipe for Fermented Gundruk ko Jhol from the Nepali Diaspora - Goya", "url": "https://www.goya.in/blog/a-beloved-recipe-for-fermented-gunrdruk-ko-jhol-from-the-nepali-diaspora"},
+{"title": "Come alive with gundruk - Down To Earth", "url": "https://www.downtoearth.org.in/environment/come-alive-with-gundruk-41794"}
+]
+},
+{
+"slug": "dhindo",
+"name": "Dhindo",
+"also_called": ["Dhido", "Dhidom", "Ḍhĩḍo"],
+"summary": "A thick, smooth porridge of buckwheat, millet or maize flour stirred in boiling water, the traditional staple of Nepal's hills.",
+"about": [
+"Dhindo is made by pouring flour into boiling water and stirring hard until it becomes a stiff, dough-like mass. Buckwheat gives a dark, nutty taste, millet is lighter and slightly sweet, and maize is mellow and yellow.",
+"It has a soft, slippery, elastic texture and little taste of its own, so it relies on what goes with it.",
+"Eat it with your fingers: pinch off a small piece, roll it, dunk it in dal, gundruk soup, meat or vegetable curry, and swallow it without much chewing. A spoon of ghee on top is common."
+],
+"culture": [
+"Dhindo is the older daily food in the mountains where rice does not grow easily. It was once seen as poorer people's food compared with rice, but it now appears on restaurant menus in Kathmandu, as interest in native grains and their nutrition grows.",
+"It is cooked in an iron pot and stirred with a stout paddle, and the stirring is called maskaaune. It is also eaten in the hills of Sikkim and Darjeeling."
+],
+"serves": "3",
+"hands_on": "20 min",
+"total": "20 min",
+"difficulty": "Medium",
+"ingredients": [
+{"group": "", "items": ["4 cups (1 liter) water", "1 cup (about 100 g) buckwheat flour", "1 1/2 cups (about 150 g) millet flour (or use all one kind; total flour about 1 1/4 cups / 250 g)", "1/2 tsp salt (optional)", "1-2 tbsp ghee, for serving"]}
+],
+"steps": [
+"Put the water and salt in a heavy pot and bring it to a hard boil.",
+"Reduce the heat to medium. Sprinkle in a few spoonfuls of the millet flour while stirring constantly with a sturdy wooden spoon.",
+"Keep adding the rest of the millet flour a little at a time, stirring to break lumps, then add the buckwheat flour the same way.",
+"Keep stirring and pressing against the sides of the pot for 7-10 minutes, until the mass is thick and smooth and starts to pull away from the sides.",
+"Cover, steam on low for 2-3 minutes, then give a final strong stir.",
+"Wet your hands or a bowl, scoop the dhindo into rounds, and top with ghee.",
+"Serve hot right away, with dal, gundruk soup or a curry."
+],
+"looks_right": [
+"It is smooth and sticky with no dry flour pockets, and holds its shape on a spoon.",
+"The color is dark brown for buckwheat blends, pale gold for millet or maize.",
+"It pulls away from the pot and feels springy, not runny and not crumbly."
+],
+"tips": [
+"Add flour slowly and keep stirring; stopping lets lumps form. Hot splatter is real, so use a long spoon.",
+"If it is too stiff, sprinkle in a little hot water; if too loose, cook and stir longer.",
+"Buckwheat flour (kuttu) and ragi/finger millet flour are sold at Indian stores; cornmeal or coarse maize flour also works.",
+"Dhindo does not keep well; make it just before eating."
+],
+"variations": [
+"Maize (makai ko dhindo), millet (kodo ko dhindo) or buckwheat (phapar ko dhindo) versions are all common.",
+"Some households stir in ghee, garlic, small pieces of chhurpi, or chopped mutton.",
+"Mixed flours are used so it is not too heavy or bitter."
+],
+"serve_with": ["Gundruk ko jhol", "Dal", "Meat or vegetable curry", "Achar", "Ghee"],
+"notes": "",
+"sources": [
+{"title": "Dhindo - Wikipedia", "url": "https://en.wikipedia.org/wiki/Dhindo"},
+{"title": "Dhido - Nepali Australian", "url": "https://nepaliaustralian.com/2017/04/21/dhido/"}
+]
+},
+{
+"slug": "aloo-tama-bodi",
+"name": "Aloo Tama Bodi",
+"also_called": ["Aloo tama", "Alu tama", "Aloo bodi tama", "Tama ko tarkari"],
+"summary": "A tangy, soupy curry of potatoes, black-eyed peas and sour fermented bamboo shoots.",
+"about": [
+"Aloo tama bodi combines potato, black-eyed peas (bodi) and sliced bamboo shoots (tama). The bamboo shoots give a sour, funky tang that sets it apart from other curries.",
+"It is brothy, with soft potatoes and creamy beans in a spiced tomato-onion base.",
+"It is usually eaten over or alongside steamed rice."
+],
+"culture": [
+"The dish is a popular home meal in Nepal, and the sour tama is the heart of it. Bamboo shoots are fermented in the hills and sold sliced, in brine or dried.",
+"Recipes vary a lot from home to home, and this version follows the method common in Nepali recipe writing."
+],
+"serves": "3",
+"hands_on": "20 min",
+"total": "1 hr (plus overnight soaking of dried beans)",
+"difficulty": "Easy",
+"ingredients": [
+{"group": "", "items": ["1/2 cup (95 g) dried black-eyed peas, soaked overnight (or one 15 oz / 400 g can, drained)", "2 tbsp vegetable or mustard oil", "1 onion, sliced", "1 tsp grated ginger", "2 garlic cloves, crushed", "2 medium potatoes (about 300 g), peeled and diced", "1 tsp ground cumin", "1 tsp ground coriander", "1/2 tsp turmeric", "1 tsp chili flakes or to taste", "1 tomato, chopped (optional)", "1/2 cup (50-100 g) sliced fermented bamboo shoots, drained", "Salt to taste", "3-4 cups (about 1 liter) hot water", "Chopped cilantro to garnish"]}
+],
+"steps": [
+"Drain the soaked black-eyed peas. Skip if using canned beans.",
+"Heat the oil in a pot over medium heat and cook the onion until golden.",
+"Add the ginger and garlic and fry for 1 minute.",
+"Add the potatoes and the peas and fry for a few minutes, stirring.",
+"Stir in the cumin, coriander, turmeric, chili and salt, and cook 1-2 minutes until fragrant. Add the tomato if using and cook until soft.",
+"Pour in the hot water, bring to a boil, then simmer until the potatoes and peas are tender (about 25-30 minutes for soaked dried peas, 15 for canned).",
+"Add the bamboo shoots and simmer 5-10 minutes so they flavor the broth.",
+"Taste and adjust salt and chili, then garnish with cilantro and serve hot."
+],
+"looks_right": [
+"Potatoes are tender but not dissolved, and peas are creamy.",
+"The broth is slightly thickened, golden-orange, and soupy rather than dry.",
+"There is a clear sour, tangy smell from the bamboo."
+],
+"tips": [
+"Canned bamboo shoots are milder and less sour; use pickled or fermented ones if you can for real flavor, and rinse them if they are too sharp.",
+"Look for fermented bamboo shoots (tama) at Nepali, Himalayan or Southeast Asian stores.",
+"Do not reduce it to a dry curry; the broth is part of the dish.",
+"A squeeze of lemon can add sourness if your shoots are mild."
+],
+"variations": [
+"Some versions add a pinch of timur (Sichuan pepper), lemon juice or a very hot chili.",
+"It can be served as a soup or a thicker stew.",
+"Dried black-eyed peas can be replaced by other beans."
+],
+"serve_with": ["Steamed rice", "Papad", "Green chili", "Achar"],
+"notes": "The fermented bamboo shoots are usually bought ready made; canned shoots work as a substitute but taste milder. Sources differ on the exact method, so treat quantities as a starting point.",
+"sources": [
+{"title": "Potato with Bamboo Shoots and Black-Eyed Beans (Aaloo Tama) - SBS Food", "url": "https://www.sbs.com.au/food/recipe/potato-with-bamboo-shoots-and-black-eyed-beans-aaloo-tama/qt340c0wr"},
+{"title": "Aloo Bodi Tama - Sous Chef", "url": "https://www.souschef.co.uk/blogs/the-bureau-of-taste/aloo-bodi-tama"}
+]
+},
+{
+"slug": "sinki-ko-jhol",
+"name": "Sinki ko Jhol",
+"also_called": ["Sinki soup", "Sinki jhol"],
+"summary": "A sour, spicy soup made from sinki, radish roots that have been fermented, dried and stored.",
+"about": [
+"Sinki is shredded radish taproot that has been fermented and sun-dried. Cooked into a soup, it gives a sour, savory, slightly funky broth with tomato, onion and chili.",
+"The broth is thin and tangy, and the sinki pieces are soft with a little chew.",
+"It is served hot with white rice, or with dhindo, and a small bowl is enough."
+],
+"culture": [
+"Sinki is a generations-old preserved food of the Nepali hills, and also of Darjeeling, Sikkim and Bhutan, and is tied to Nepali, Lepcha, Bhutia and Sherpa communities. Rural women usually make it and pass on the skill.",
+"It is a winter food, and it is believed to be good for digestion and an upset stomach. It is a close cousin of gundruk, which is made from leaves rather than roots."
+],
+"serves": "3",
+"hands_on": "20 min",
+"total": "30 min with store-bought sinki (making sinki takes 2-4 weeks fermenting plus drying)",
+"difficulty": "Easy",
+"ingredients": [
+{"group": "", "items": ["1/4 cup (about 15 g) dried sinki", "2 tbsp mustard oil or other oil", "1 onion, chopped", "2 garlic cloves, chopped", "1 tomato, chopped", "1-2 green chilies, slit", "1/2 tsp turmeric", "Salt to taste", "3 cups (750 ml) water (rice-washing water is traditional)", "Cilantro to garnish"]}
+],
+"steps": [
+"Soak the sinki in water for about 10 minutes, then squeeze out the water and chop if the pieces are long.",
+"Heat the oil in a pot and fry the onion and garlic until soft.",
+"Add the tomato and green chilies and cook until the tomato breaks down.",
+"Stir in the sinki, turmeric and salt, and fry for a few minutes.",
+"Add the water and bring to a boil.",
+"Simmer about 10 minutes until the flavors blend and the sinki is soft.",
+"Taste for salt and sourness, garnish with cilantro, and serve hot."
+],
+"looks_right": [
+"The soup is thin and cloudy, golden-red, with a sharp sour smell.",
+"Sinki pieces are soft, not hard or gritty."
+],
+"tips": [
+"Sinki is sold at Nepali and Himalayan grocery stores and online. Dried gundruk is the closest substitute.",
+"Rinse it briefly; it is strong, and soaking too long loses flavor.",
+"Salt carefully; the sinki itself carries no added salt."
+],
+"variations": [
+"Some cooks use rice-washing water for the broth.",
+"Sinki is also stir-fried with garlic and dried chilies, mixed into a pickle with mustard oil and chili, or added to vegetable curries for sourness."
+],
+"serve_with": ["Steamed rice", "Dhindo", "Boiled potatoes", "Achar"],
+"notes": "Usually bought, not made at home. Sinki is made by wilting radish roots, shredding them, packing tightly into a jar or a straw-lined pit (no salt), and fermenting for roughly 15-40 days before sun-drying. It keeps for a long time. I could not find a complete measured sinki jhol recipe, so quantities are estimates based on the general method.",
+"sources": [
+{"title": "Sinki (food) - Wikipedia", "url": "https://en.wikipedia.org/wiki/Sinki_(food)"},
+{"title": "Sinki: traditional fermentation of radish, India - Agriculture Institute", "url": "https://agriculture.institute/food-chemistry-and-physiology/sinki-traditional-fermentation-radish-india"}
+]
+},
+{
+"slug": "sukuti",
+"name": "Sukuti",
+"also_called": ["Sukuti sadeko", "Sandheko", "Sakhekya (Limbu)"],
+"summary": "Spiced dried meat, usually buffalo, eaten fried or tossed into a hot, tangy salad called sadeko.",
+"about": [
+"Sukuti is lean meat cut in thin strips, spiced and dried over a fire or in the sun. It is chewy and smoky and keeps for a long time. Buffalo is most common, but goat, lamb and others are used.",
+"Sukuti sadeko is the snack: the dried meat is fried, grilled or roasted, then pounded and mixed with onion, chili, spices and a little oil. It is spicy, salty and sour in turn, crisp in places and chewy in others.",
+"It is eaten as a side with rice, as a snack with drinks, or as part of a curry."
+],
+"culture": [
+"Sukuti began as a way to preserve meat after animal sacrifices, so a whole animal could be used. Meat was a rare luxury in remote places, and dried meat helped through hard winters.",
+"It is a staple of the Limbu people, who call it sakhekya. Today it is sold in shops and restaurants all year round."
+],
+"serves": "2-3 as a snack",
+"hands_on": "25 min",
+"total": "30 min using ready-made sukuti",
+"difficulty": "Easy",
+"ingredients": [
+{"group": "Sukuti sadeko", "items": ["3.5 oz (100 g) dried buffalo or goat sukuti (or beef jerky, unflavored if possible)", "1 tbsp mustard oil, plus oil for frying", "1/2 small red onion, finely chopped", "1 small tomato, chopped", "1 green chili, chopped", "1 tsp ginger-garlic paste", "1/2 tsp ground cumin", "1/4 tsp turmeric", "1/2 tsp red chili powder", "Pinch of salt", "Juice of 1/2 lemon", "2 tbsp chopped cilantro or spring onion greens"]}
+],
+"steps": [
+"If the sukuti is very hard, soak it in warm water for 10 minutes, then squeeze dry and tear or cut into small strips.",
+"Heat a little oil in a pan and fry or dry-roast the sukuti for a few minutes until it is hot and crisp at the edges.",
+"Pound it lightly in a mortar, or chop it, to break it into small pieces.",
+"In a bowl, mix the onion, tomato, green chili and ginger-garlic paste.",
+"Add cumin, turmeric, chili powder and salt.",
+"Heat the mustard oil until it smokes, cool it for a moment, then pour it over the spiced vegetables.",
+"Add the sukuti, lemon juice and cilantro and toss well. Taste and adjust salt and chili.",
+"Serve right away while it is still warm and crisp."
+],
+"looks_right": [
+"The sukuti pieces are crisp outside and chewy inside, not rock-hard or soggy.",
+"The mixture is lightly oily and well coated, smelling of smoke, chili and mustard oil.",
+"Onions and tomato stay fresh and a little crunchy."
+],
+"tips": [
+"Unflavored beef jerky or dried lamb works if you cannot find sukuti; skip extra salt and sweet marinades.",
+"Fry or roast it only briefly; overcooking makes it tough.",
+"Mustard oil is the signature flavor; use any oil and add a pinch of timur (Sichuan pepper) if you cannot find it."
+],
+"variations": [
+"Sukuti can be fried, grilled or rehydrated into a gravy and served as a curry.",
+"Chicken, goat, lamb and fish are also dried this way.",
+"Some cooks add timur, lemon and extra chili for a sharper salad."
+],
+"serve_with": ["Steamed rice", "Chiura (beaten rice)", "Dal", "Local beer or raksi", "Sliced cucumber"],
+"notes": "Usually bought, not made at home. To make it: cut lean meat into thin strips, trim off all fat, coat with salt and spices, then hang over a wood fire or dry in the sun on a clean cloth until hard and dry. Quantities in the sadeko recipe are estimates because sources describe the method without exact measurements.",
+"sources": [
+{"title": "Sukuti - Wikipedia", "url": "https://en.wikipedia.org/wiki/Sukuti"},
+{"title": "Sukuti: The Dry Meat Delicacy - ECS Nepal", "url": "https://ecs.com.np/food/sukutithe-dry-meat-delicacy"},
+{"title": "Sukuti Marinade - Explore Nepal", "url": "https://www.explorenepal.com/recipes/marinades/sukuti_marinade.php"}
+]
+}
+]
